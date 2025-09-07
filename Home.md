@@ -19,4 +19,4 @@
 ## Locations
 
 * [[Long Wharf]]
-* [[Morgan Fel Fortress]]
+* [[Morgan Fel]]
