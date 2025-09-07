@@ -13,6 +13,8 @@
 ## Factions
 
 * [[Galdor]]
+* [[Longshoreman Union]]
+* [[Shipping Magnates]]
 * [[Swaithia]]
 * [[Voldor]]
 
