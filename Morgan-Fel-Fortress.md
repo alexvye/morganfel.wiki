@@ -3,6 +3,9 @@
 
 ### Rooms
 1. **Captain's Room**
+
+[[Josey Wales]]
+
 2. Captain's Guard Room
 3. Vault 
 4. Asst Guard
